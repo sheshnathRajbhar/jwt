@@ -1,0 +1,25 @@
+GET http://localhost:3000/posts
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoia3lhbCIsImlhdCI6MTc1NjAxOTMyNywiZXhwIjoxNzU2MDE5Mzg3fQ.f8gkNdcv9WtR6TIuA84MAKGgRjqNmkEoyJB6EGxLzXI
+
+###
+
+POST http://localhost:4000/login
+Content-Type: application/json
+
+{
+    "name":"kyal"
+}
+
+###
+
+POST http://localhost:4000/token
+Content-Type: application/json
+
+{
+    "token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoia3lhbCIsImlhdCI6MTc1NjAxOTIxMiwiZXhwIjoxNzU2MDE5MzMyfQ.CxaEnOh_dOCvXPy9qYYu6YPKbyU9hF3CzdeTxHjQeOU"
+}
+
+
+###
+DELETE  http://localhost:4000/logout
